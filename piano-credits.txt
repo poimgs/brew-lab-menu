@@ -1,0 +1,5 @@
+Piano samples: Salamander Grand Piano V3 by Alexander Holm (a Yamaha C5)
+Licence: Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/
+Source: https://archive.org/details/SalamanderGrandPianoV3
+        (FLAC files from https://github.com/sfzinstruments/SalamanderGrandPiano)
+Changes: one of the 16 loudness layers (v10), 21 notes; each shortened with a fade, made equally loud, and converted to MP3.
